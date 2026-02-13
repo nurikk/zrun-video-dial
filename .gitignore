@@ -1,0 +1,5 @@
+*.apk
+*.mp4
+*.avi
+decompiled/
+__pycache__/
